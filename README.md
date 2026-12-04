@@ -33,6 +33,7 @@
 | 机场名称 | 优惠码 | 活动时间 | 优惠内容 | 备注 | 官网链接 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 一枝红杏加速器 | `11meigui` | 长期有效 | 全场 9折 | 老牌机场，服务时长超过12年+ | [点击直达官网](https://go2lk.pages.dev/cuakh4) |
+| CyberGuard机场 | `DEC2026R` |  2026年12月31日 | 全场75折，12月福利活动 | 稳定机场 | [点击直达官网](https://go2lk.pages.dev/a64sw2) |
 | CyberGuard机场 | `11meigui` | 长期有效 | 全场75 折 | 稳定机场 | [点击直达官网](https://go2lk.pages.dev/a64sw2) |
 | CyberGuard机场 | `clashx.cc` | 长期有效 | 全场75 折 | 稳定机场 | [点击直达官网](https://go2lk.pages.dev/a64sw2) |
 | BigME.Pro大米机场 | `clashx.cc` | 长期有效 | 全场9折 | 全场9折，新老客户都适用 | [点击直达官网](https://go2lk.pages.dev/kfhpxe) |
