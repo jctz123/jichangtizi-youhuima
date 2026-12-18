@@ -54,6 +54,7 @@
 | 疾风云机场 | `JFXMAS65` | 2026年12月24号 | 6.5折优惠 | 两年套餐 | [点击直达官网](https://go2lk.pages.dev/cwewxe) |
 | 扬帆云 | `618` | 长期有效 | 7折 | 年付7折 | [点击直达官网](https://go2lk.pages.dev/cpg4r7) |
 | 红杏云机场 | `hx2026` | 长期有效 | 全场8.8折 | 新用户专享首单8.8折优惠码 | [点击直达官网](https://go2lk.pages.dev/xmjwtx) |
+| 红杏云机场 | `红杏云全新升级2027` | 2027年3月10日 | 全场8.8折 | 不限套餐，全场通用 | [点击直达官网](https://go2lk.pages.dev/xmjwtx) |
 | 糖果云机场 | `clashx.cc` | 长期有效 | 全场7折 | 可用两次 | [点击直达官网](https://go2lk.pages.dev/srba8y) |
 | 糖果云机场 | `candy2026` | 长期有效 | 全场8.8折 | 首次购买限用一次 | [点击直达官网](https://go2lk.pages.dev/srba8y) |
 | 闪电猫机场 | 无需优惠码 | 长期有效 | 年付8折 | 年付8折优惠 | [点击直达官网](https://go2lk.pages.dev/6p9tjh) |
