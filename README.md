@@ -37,7 +37,9 @@
 | CyberGuard机场 | `clashx.cc` | 长期有效 | 全场75 折 | 稳定机场 | [点击直达官网](https://go2lk.pages.dev/a64sw2) |
 | BigME.Pro大米机场 | `clashx.cc` | 长期有效 | 全场9折 | 全场9折，新老客户都适用 | [点击直达官网](https://go2lk.pages.dev/kfhpxe) |
 | BigME.Pro大米机场 | `happy90%` | 长期有效 | 全场9折 | 10元或者以上的月费/年费可以用 | [点击直达官网](https://go2lk.pages.dev/kfhpxe) |
-| 肥猫云 | `clashx.cc` | 长期有效 | 9折 | 月/季/半年付（年付加强版除外） | [官网直达链接](https://go2lk.pages.dev/um2wxw) |
+| 肥猫云 | `FM202780` | 2027年1月20日 | 8折 | 年付（年付加强版除外） | [官网直达链接](https://go2lk.pages.dev/um2wxw) |
+| 肥猫云 | `FM202785` | 2027年1月20日 | 85折 | 月/季/半年付（年付加强版除外）跨年特惠 | [官网直达链接](https://go2lk.pages.dev/um2wxw) |
+| 肥猫云 | `clashx.cc` | 长期有效 | 9折 | 月/季/半年付（年付加强版除外）跨年特惠 | [官网直达链接](https://go2lk.pages.dev/um2wxw) |
 | 咕嘎云机场 | `clashx.cc` | 长期有效 | 全场8折 | 优惠码活动 | [点击直达官网](https://go2lk.pages.dev/dq27tj) |
 | 咕嘎云机场 | `NYN9Z` | 长期有效 | 全场9折 | 新用户9折码 | [点击直达官网](https://go2lk.pages.dev/dq27tj) |
 | 雪橇云机场 | `11meigui` | 长期有效 | 全场85 折 | 稳定机场 | [点击直达官网](https://go2lk.pages.dev/s9u7kg) |
