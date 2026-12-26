@@ -41,6 +41,7 @@
 | 肥猫云 | `FM202785` | 2027年1月20日 | 85折 | 月/季/半年付（年付加强版除外）跨年特惠 | [官网直达链接](https://go2lk.pages.dev/um2wxw) |
 | 肥猫云 | `clashx.cc` | 长期有效 | 9折 | 月/季/半年付（年付加强版除外）跨年特惠 | [官网直达链接](https://go2lk.pages.dev/um2wxw) |
 | 赔钱机场 | `恭喜通关2026` |  2027年1月3日 | 全场7折，赔钱机场双旦活动 | 稳定机场 | [点击直达官网](https://赔钱.com/#/register?code=RJXPmRBE) |
+| 咕嘎云机场 | `-` | 2027年1月5日 | 全场8折 | 双旦限时优惠 | [点击直达官网](https://go2lk.pages.dev/dq27tj) |
 | 咕嘎云机场 | `clashx.cc` | 长期有效 | 全场8折 | 优惠码活动 | [点击直达官网](https://go2lk.pages.dev/dq27tj) |
 | 咕嘎云机场 | `NYN9Z` | 长期有效 | 全场9折 | 新用户9折码 | [点击直达官网](https://go2lk.pages.dev/dq27tj) |
 | 雪橇云机场 | `11meigui` | 长期有效 | 全场85 折 | 稳定机场 | [点击直达官网](https://go2lk.pages.dev/s9u7kg) |
