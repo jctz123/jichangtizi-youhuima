@@ -52,9 +52,6 @@
 | 扬帆云 | clashx.cc | 长期有效 | 7折 | 年费7.0折优惠 | [点击直达官网](https://go2lk.pages.dev/cpg4r7) |
 | 蓝帆云机场 | `lanfan` | 长期有效 | 7折优惠 | 年付套餐 | [点击直达官网](https://go2lk.pages.dev/6t7yf3) |
 | WgetCloud机场 | 无需优惠码 | 长期有效 | 85折体验 | 新用户 | [点击直达官网](https://go2lk.pages.dev/p6d3uc) |
-| 疾风云机场 | `JFXMAS90` | 2026年12月24号 | 9折优惠 | 半年套餐 | [点击直达官网](https://go2lk.pages.dev/cwewxe) |
-| 疾风云机场 | `JFXMAS69` | 2026年12月24号 | 6.9折优惠 | 年付套餐 | [点击直达官网](https://go2lk.pages.dev/cwewxe) |
-| 疾风云机场 | `JFXMAS65` | 2026年12月24号 | 6.5折优惠 | 两年套餐 | [点击直达官网](https://go2lk.pages.dev/cwewxe) |
 | 扬帆云 | `618` | 长期有效 | 7折 | 年付7折 | [点击直达官网](https://go2lk.pages.dev/cpg4r7) |
 | 红杏云机场 | `hx2026` | 长期有效 | 全场8.8折 | 新用户专享首单8.8折优惠码 | [点击直达官网](https://go2lk.pages.dev/xmjwtx) |
 | 红杏云机场 | `红杏云全新升级2027` | 2027年3月10日 | 全场8.8折 | 不限套餐，全场通用 | [点击直达官网](https://go2lk.pages.dev/xmjwtx) |
